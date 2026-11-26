@@ -1,4 +1,4 @@
-# Personal Finance OS — v0.1.1
+# Personal Finance OS — v0.1.2
 
 Mobile-first, offline-capable static PWA for personal manual finance. Arabic RTL and English LTR, dark/light. No external JavaScript, data backend, or analytics. Data begins empty and is stored per origin in IndexedDB. HTTPS is required on iPhone for service workers and Web Crypto.
 
@@ -28,3 +28,6 @@ This is a working source-code prototype, not a fully validated production financ
 
 ## v0.1.1 deployment changes
 Flat deployment layout, dedicated 180px iOS icon, and service worker cache scoped to this application path. Other websites under the same origin are not isolated by IndexedDB; use the encrypted lock and avoid untrusted apps on the same origin. Deploy only application code, never financial backups. Browser and physical iPhone tests remain outstanding.
+
+## v0.1.2
+Added EGP, per-currency balances and original-currency income/expenses, report period presets, surplus rate and six-month cash-flow bars. FX values are illustrative until manually confirmed. Existing saved data and backups receive the new currency on load without resetting existing transactions. New transactions retain FX snapshots. Nine additional multicurrency assertions pass. Real iPhone UI and offline tests remain required.
