@@ -1,4 +1,4 @@
-# Personal Finance OS — v0.1.3
+# Personal Finance OS — v0.1.4
 
 Mobile-first, offline-capable static PWA for personal manual finance. Arabic RTL and English LTR, dark/light. No external JavaScript, data backend, or analytics. Data begins empty and is stored per origin in IndexedDB. HTTPS is required on iPhone for service workers and Web Crypto.
 
@@ -34,3 +34,6 @@ Added EGP, per-currency balances and original-currency income/expenses, report p
 
 ## v0.1.3
 Quick transaction entry: amount first, single-select touch chips, optional details, remembered last successful new transaction selections (type, account, category, priority, project, destination/debt). Amount, date, notes and template checkbox are not reused. Merchant removed from entry; existing merchant history preserved.
+
+## v0.1.4
+One canonical launch URL (GitHub Pages root). Versioned app assets, service worker immediate activation and foreground update checks, visible app version and manual check button. User-requested one-time clean start: active data is now stored in finance-os-local-v2 and the previous finance-os-local database is deleted when the new app opens. Other open old tabs can delay deletion; close them. Subsequent releases must keep finance-os-local-v2 to preserve new data. Local databases remain separate between devices and potentially Safari versus installed iOS app. No server sync.
